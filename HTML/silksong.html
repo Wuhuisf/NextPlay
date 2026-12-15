@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextPlay - Hollow Knight: Silksong</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/jeux.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><span class="marque">Next<b>Play</b></span></a>
+        <div class="zone-centre">
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#jeux">Jeux</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+        </nav>
+        <form class="barre-recherche" role="search" id="form-recherche">
+            <input type="search" id="recherche" placeholder="Slime, RPG, infiltration…" aria-label="Rechercher un jeu" list="suggestions-jeux">
+            <datalist id="suggestions-jeux"></datalist>
+        </form>
+        <button class="recherche" aria-label="Recherche">
+            <svg class="icone-loupe" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>
+            </svg>
+            <svg class="icone-fermer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <path d="M6 6l12 12M18 6L6 18"/>
+            </svg>
+        </button>
+        </div>
+    </header>
+
+    <main class="fiche">
+        <div class="bandeau">
+            <img src="../images/Silksong-2.jpg" alt="">
+        </div>
+
+        <section class="fiche-haut">
+            <img class="jaquette" src="../images/Silksong.jpg" alt="Hollow Knight: Silksong">
+
+            <div class="panneau">
+                <h1>Hollow Knight: Silksong</h1>
+                <ul class="puces">
+                    <li>Note <strong>90</strong></li>
+                    <li>Histoire <strong>28 h</strong></li>
+                    <li>Plateformes à compléter</li>
+                </ul>
+
+                <h2>Où l'acheter</h2>
+                <p>Offres à compléter.</p>
+            </div>
+        </section>
+
+        <section class="fiche-bas">
+            <h2>Description</h2>
+            <p>Incarnez Hornet et grimpez à travers un royaume inconnu, avec aiguille et fil.</p>
+
+            <h2>Temps de jeu</h2>
+            <table>
+                <tr><th>Histoire principale</th><td>28 h</td></tr>
+                <tr><th>Histoire + extras</th><td>47,5 h</td></tr>
+                <tr><th>100 %</th><td>65,5 h</td></tr>
+            </table>
+
+            <h2>Avis</h2>
+            <article class="avis"><p>
+                Pour Silksong, j'ai le même ressenti que pour le premier Hollow Knight : l'ambiance, les graphismes, 
+                les mécaniques et l'histoire sont excellents, et c'est encore un jeu indépendant. J'apprécie en plus que les 
+                contenus supplémentaires soient gratuits, ce qui est rare aujourd'hui et montre le respect de Team Cherry envers 
+                les joueurs.
+            </p></article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NextPlay - Tous droits réservés.</p>
+        <h3><strong>Communauté Discord</strong></h3>
+        <a class="discord" href="https://discord.com/invite/silksong" target="_blank" rel="noopener noreferrer">Hollow Knight: Silksong</a>
+    </footer>
+</body>
+</html>
