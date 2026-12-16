@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextPlay - Monster Hunter Wilds</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/jeux.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><span class="marque">Next<b>Play</b></span></a>
+        <div class="zone-centre">
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#jeux">Jeux</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+        </nav>
+        <form class="barre-recherche" role="search" id="form-recherche">
+            <input type="search" id="recherche" placeholder="Slime, RPG, infiltration…" aria-label="Rechercher un jeu" list="suggestions-jeux">
+            <datalist id="suggestions-jeux"></datalist>
+        </form>
+        <button class="recherche" aria-label="Recherche">
+            <svg class="icone-loupe" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>
+            </svg>
+            <svg class="icone-fermer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <path d="M6 6l12 12M18 6L6 18"/>
+            </svg>
+        </button>
+        </div>
+    </header>
+
+    <main class="fiche">
+        <div class="bandeau">
+            <img src="../images/Monster-hunter-wilds-2.jpg" alt="">
+        </div>
+
+        <section class="fiche-haut">
+            <img class="jaquette" src="../images/Monster-hunter-wilds.jpg" alt="Monster Hunter Wilds">
+
+            <div class="panneau">
+                <h1>Monster Hunter Wilds</h1>
+                <ul class="puces">
+                    <li>Note <strong>88</strong></li>
+                    <li>Histoire <strong>18 h</strong></li>
+                    <li>PC / Ps5 / Xbox / Switch 2 (4 decembre)</li>
+                </ul>
+
+                <h2>Où l'acheter</h2>
+                <ul class="boutiques">
+                    <li class="meilleur">
+                    <span>Steam</span>
+                    <strong>29,99€</strong>
+                    <a href="https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/" target="_blank" rel="noopener noreferrer" class="bouton-voir">Voir l'offre</a>
+                    </li>
+                    <li>
+                    <span>Eneba</span>
+                    <strong>23,11 €</strong>
+                    <a href="https://www.eneba.com/fr/steam-monster-hunter-wilds-pc-steam-key-europe" target="_blank" rel="noopener noreferrer" class="bouton-voir">Voir l'offre</a>
+                    </li>
+                    <li class="meilleur">
+                    <span>Instant-Gaming</span>
+                    <strong>22,59 €</strong>
+                    <a href="https://www.instant-gaming.com/fr/7930-acheter-monster-hunter-wilds-pc-steam/" target="_blank" rel="noopener noreferrer" class="bouton-voir">Voir l'offre</a>
+                    </li>
+                </ul>
+                <p class="maj">Prix relevés le 16/12/2026</p>
+            </div>
+        </section>
+
+        <section class="fiche-bas">
+            <h2>Description</h2>
+            <p>
+                Monster Hunter Wilds est un jeu d'action et de chasse développé par Capcom, 
+                dans lequel vous incarnez un chasseur chargé d'explorer les Terres interdites. 🐉 
+                Partez à la découverte d'un monde sauvage et vivant, traquez des monstres gigantesques, 
+                récoltez des ressources, fabriquez des armes et améliorez votre équipement. Entre exploration, 
+                chasse et survie, chaque expédition réserve de nouveaux défis !Un univers spectaculaire, 
+                rempli de créatures imposantes, d'écosystèmes dynamiques et de combats intenses à vivre à votre rythme.
+            </p>
+
+            <h2>Temps de jeu</h2>
+            <table>
+                <tr><th>Histoire principale</th><td>18 h</td></tr>
+                <tr><th>Histoire + extras</th><td>46 h</td></tr>
+                <tr><th>100 %</th><td>115 h +</td></tr>
+            </table>
+
+            <h2>Avis</h2>
+            <article class="avis">
+                <h3>Monster Hunter : des monstres crédibles au cœur d’écosystèmes vivants</h3>
+                <p>
+                    J’aime beaucoup la licence Monster Hunter. Chasser des wyvernes géantes avec mes amis 
+                    est extrêmement drôle, surtout quand on doit s’organiser, se placer correctement et éviter 
+                    les attaques les plus dangereuses. Ces moments de coopération rendent chaque chasse mémorable. 
+                    Ce que j’apprécie aussi, c’est que les jeux explorent vraiment la faune et la flore de leurs mondes. 
+                    Les créatures ne sont pas seulement là pour être combattues : elles ont des comportements, des habitats 
+                    et des rôles dans leur écosystème. Capcom s’inspire du monde réel pour donner une base crédible à ce 
+                    univers fantastique, ce qui rend l’exploration et l’observation des monstres encore plus intéressantes.
+                </p>
+            </article>
+
+            <h2>Jeux similaires</h2>
+            <ul>
+                <li><a href="#">Nom du jeu similaire</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NextPlay - Tous droits réservés.</p>
+        <h3><strong>Communauté Discord</strong></h3>
+        <a class="discord" href="https://discord.com/invite/mhwilds">Monster Hunter Wilds</a>
+    </footer>
+</body>
+</html>

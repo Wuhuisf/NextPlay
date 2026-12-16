@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextPlay - ARK: Survival Evolved</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/jeux.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><span class="marque">Next<b>Play</b></span></a>
+        <div class="zone-centre">
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#jeux">Jeux</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+        </nav>
+        <form class="barre-recherche" role="search" id="form-recherche">
+            <input type="search" id="recherche" placeholder="Slime, RPG, infiltration…" aria-label="Rechercher un jeu" list="suggestions-jeux">
+            <datalist id="suggestions-jeux"></datalist>
+        </form>
+        <button class="recherche" aria-label="Recherche">
+            <svg class="icone-loupe" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>
+            </svg>
+            <svg class="icone-fermer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <path d="M6 6l12 12M18 6L6 18"/>
+            </svg>
+        </button>
+        </div>
+    </header>
+
+    <main class="fiche">
+        <div class="bandeau">
+            <img src="../images/Ark-survival-evolved-2.jpg" alt="">
+        </div>
+
+        <section class="fiche-haut">
+            <img class="jaquette" src="../images/Ark-survival-evolved.jpg" alt="ARK: Survival Evolved">
+            <div class="panneau">
+                <h1>ARK: Survival Evolved</h1>
+                <ul class="puces">
+                    <li>Note <strong>70</strong></li>
+                    <li>Histoire <strong>69 h</strong></li>
+                    <li>Plateformes à compléter</li>
+                </ul>
+                <h2>Où l'acheter</h2>
+                <ul class="boutiques">
+                    <li class="meilleur">
+                    <span>Steam</span>
+                    <strong>14,79€</strong>
+                    <a href="https://store.steampowered.com/app/346110/ARK_Survival_Evolved/" target="_blank" rel="noopener noreferrer" class="bouton-voir">Voir l'offre</a>
+                    </li>
+                    <li class="meilleur">
+                    <span>Instant-Gaming</span>
+                    <strong>12.82€</strong>
+                    <a href="https://www.instant-gaming.com/fr/904-acheter-ark-survival-evolved-pc-mac-jeu-steam/" target="_blank" rel="noopener noreferrer" class="bouton-voir">Voir l'offre</a>
+                    </li>
+                </ul>
+                <p class="maj">Prix relevés le 16/12/2026</p>
+            </div>
+        </section>
+
+        <section class="fiche-bas">
+            <h2>Description</h2>
+            <p>Survivez sur une île de dinosaures : récoltez, construisez et apprivoisez.</p>
+
+            <h2>Temps de jeu</h2>
+            <table>
+                <tr><th>Histoire principale</th><td>69 h</td></tr>
+                <tr><th>Histoire + extras</th><td>314 h</td></tr>
+                <tr><th>100 %</th><td>200–750 hours</td></tr>
+            </table>
+
+            <h2>Avis</h2>
+            <article class="avis"><p>
+                J'ai beaucoup aimé ARK, que je trouve excellent. Sa faune et sa flore sont ce qui m'a le plus marqué : explorer une 
+                île remplie de créatures préhistoriques donne vraiment envie de tout découvrir. À cela s'ajoute un système de survie 
+                complet, où il faut récolter, fabriquer et s'adapter pour tenir dans un monde hostile. C'est un jeu qui donne le 
+                sentiment de progresser à chaque session.
+            </p></article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NextPlay - Tous droits réservés.</p>
+        <h3><strong>Communauté Discord</strong></h3>
+        <a class="discord" href="https://discord.gg/playark" target="_blank" rel="noopener noreferrer">ARK Official</a>
+    </footer>
+</body>
+</html>

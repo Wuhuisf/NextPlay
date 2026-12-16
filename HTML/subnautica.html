@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextPlay - Subnautica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/jeux.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><span class="marque">Next<b>Play</b></span></a>
+        <div class="zone-centre">
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#jeux">Jeux</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+        </nav>
+        <form class="barre-recherche" role="search" id="form-recherche">
+            <input type="search" id="recherche" placeholder="Slime, RPG, infiltration…" aria-label="Rechercher un jeu" list="suggestions-jeux">
+            <datalist id="suggestions-jeux"></datalist>
+        </form>
+        <button class="recherche" aria-label="Recherche">
+            <svg class="icone-loupe" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>
+            </svg>
+            <svg class="icone-fermer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <path d="M6 6l12 12M18 6L6 18"/>
+            </svg>
+        </button>
+        </div>
+    </header>
+
+    <main class="fiche">
+        <div class="bandeau">
+            <img src="../images/Subnautica-2.jpg" alt="">
+        </div>
+
+        <section class="fiche-haut">
+            <img class="jaquette" src="../images/Subnautica.jpg" alt="Subnautica">
+
+            <div class="panneau">
+                <h1>Subnautica</h1>
+                <ul class="puces">
+                    <li>Note <strong>87</strong></li>
+                    <li>Histoire <strong>29,5 h</strong></li>
+                    <li>Plateformes à compléter</li>
+                </ul>
+
+                <h2>Où l'acheter</h2>
+                <ul class="boutiques">
+                    <li class="meilleur">
+                    <span>Steam</span>
+                    <strong>29,99€</strong>
+                    <a href="https://store.steampowered.com/app/264710/Subnautica/" target="_blank" rel="noopener noreferrer" class="bouton-voir">Voir l'offre</a>
+                    </li>
+                    <li>
+                    <span>Eneba</span>
+                    <strong>7,58€</strong>
+                    <a href="https://www.eneba.com/fr/steam-subnautica-steam-key-global" target="_blank" rel="noopener noreferrer" class="bouton-voir">Voir l'offre</a>
+                    </li>
+                    <li class="meilleur">
+                    <span>Instant-Gaming</span>
+                    <strong>7.39€</strong>
+                    <a href="https://www.instant-gaming.com/fr/1003-acheter-subnautica-pc-mac-steam/" target="_blank" rel="noopener noreferrer" class="bouton-voir">Voir l'offre</a>
+                    </li>
+                </ul>
+                <p class="maj">Prix relevés le 16/12/2026</p>
+            </div>
+        </section>
+
+        <section class="fiche-bas">
+            <h2>Description</h2>
+            <p>Plongez dans un océan extraterrestre : explorez, fabriquez et survivez.</p>
+
+            <h2>Temps de jeu</h2>
+            <table>
+                <tr><th>Histoire principale</th><td>29,5 h</td></tr>
+                <tr><th>Histoire + extras</th><td>42,5 h</td></tr>
+                <tr><th>100 %</th><td>51,5 h</td></tr>
+            </table>
+
+            <h2>Avis</h2>
+            <article class="avis"><p>
+                Subnautica est mon coup de cœur. J'y ai passé environ 50 heures, et malgré ma thalassophobie, ce fut une 
+                expérience marquante. L'océan de la planète est à la fois magnifique et angoissant, et chaque plongée plus 
+                profonde est un mélange de peur et de curiosité. C'est un jeu que je recommande à tout le monde.
+            </p></article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NextPlay - Tous droits réservés.</p>
+        <h3><strong>Communauté Discord</strong></h3>
+        <a class="discord" href="https://discord.com/invite/subnautica" target="_blank" rel="noopener noreferrer">Subnautica Official</a>
+    </footer>
+</body>
+</html>

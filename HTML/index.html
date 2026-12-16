@@ -1,11 +1,226 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>NextPlay</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="../js/script.js" defer></script>
 </head>
 <body>
-    
+    <header>
+        <h1><a href="index.html" class="logo"><span class="marque">Next<b>Play</b></span></a></h1>
+        <div class="zone-centre">
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#jeux">Jeux</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+            </ul>
+        </nav>
+        <form class="barre-recherche" role="search" id="form-recherche">
+            <input type="search" id="recherche" placeholder="Slime, RPG, infiltration…" aria-label="Rechercher un jeu" list="suggestions-jeux">
+            <datalist id="suggestions-jeux"></datalist>
+        </form>
+        <button class="recherche" aria-label="Recherche">
+            <svg class="icone-loupe" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>
+            </svg>
+            <svg class="icone-fermer" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <path d="M6 6l12 12M18 6L6 18"/>
+            </svg>
+        </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-texte">
+                <span class="tag">Coup de cœur</span>
+                <h2>The Legend of Zelda: Breath of the Wild</h2>
+                <p>Réveillez-vous dans un Hyrule en ruines et explorez librement un monde ouvert.</p>
+                <span class="badge">97</span>
+                <a href="zelda-botw.html" class="bouton-voir">Voir plus</a>
+            </div>
+            <img src="../images/Zelda-breath-of-the-wild.jpg" alt="The Legend of Zelda: Breath of the Wild">
+            <video src="../videos/Zelda-breath-of-the-wild.mp4" muted loop playsinline></video>
+        </section>
+        <section id="jeux">
+            <h2>Jeux recommandés</h2>
+            <article class="cartes">
+                <div class="visuel">
+                    <img src="../images/Slime-rancher-2.jpg" alt="Slime Rancher 2">
+                    <video src="../videos/Slime-rancher-2.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Slime Rancher 2</h3>
+                    <span class="badge">76</span>
+                </div>
+                <p>Explorez l'île mystérieuse de l'Arc-en-Ciel, capturez des slimes adorables et développez votre ranch dans un monde coloré rempli de secrets et de découvertes.</p>
+                <a href="slime-rancher-2.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <article class="cartes">
+                <div class="visuel">
+                    <img src="../images/Cyberpunk-2077.jpg" alt="Cyberpunk 2077">
+                    <video src="../videos/Cyberpunk-2077.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Cyberpunk 2077</h3>
+                    <span class="badge">85</span>
+                </div>
+                <p>Plongez dans Night City, une mégalopole futuriste dominée par les technologies et les corporations. Incarnez V et façonnez votre destin dans un monde ouvert.</p>
+                <a href="cyberpunk-2077.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <article class="cartes">
+                <div class="visuel">
+                    <img src="../images/Metal-gear-solid.jpg" alt="Metal Gear Solid">
+                    <video src="../videos/Metal-gear-solid.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Metal Gear Solid</h3>
+                    <span class="badge">89</span>
+                </div>
+                <p>Une saga d'infiltration et d'espionnage tactique où discrétion, stratégie et action se mêlent au cœur de conflits militaires.</p>
+                <a href="metal-gear-solid.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <article class="cartes">
+                <div class="visuel">
+                    <img src="../images/Monster-hunter-wilds.jpg" alt="Monster Hunter Wilds">
+                    <video src="../videos/Monster-hunter-wilds.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Monster Hunter Wilds</h3>
+                    <span class="badge">88</span>
+                </div>
+                <p>Partez à la chasse aux monstres dans un monde sauvage et dynamique. Explorez des environnements hostiles et affrontez des créatures gigantesques.</p>
+                <a href="monster-hunter-wilds.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <!-- ===== Hollow Knight ===== -->
+            <article class="cartes">
+                <div class="visuel">
+                    <!-- IMAGE : images/Hollow-knight.jpg -->
+                    <img src="../images/Hollow-knight.jpg" alt="Hollow Knight">
+                    <!-- VIDEO : videos/Hollow-knight.mp4 -->
+                    <video src="../videos/Hollow-knight.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Hollow Knight</h3>
+                    <span class="badge">90</span>
+                </div>
+                <p>Explorez Hallownest, un royaume souterrain peuplé d’insectes, entre combats précis et secrets.</p>
+                <a href="hollow-knight.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <!-- ===== Hollow Knight: Silksong ===== -->
+            <article class="cartes">
+                <div class="visuel">
+                    <!-- IMAGE : images/Silksong.jpg -->
+                    <img src="../images/Silksong.jpg" alt="Hollow Knight: Silksong">
+                    <!-- VIDEO : videos/Silksong.mp4 -->
+                    <video src="../videos/Silksong.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Hollow Knight: Silksong</h3>
+                    <span class="badge">90</span>
+                </div>
+                <p>Incarnez Hornet et grimpez à travers un royaume inconnu, avec aiguille et fil.</p>
+                <a href="silksong.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <!-- ===== Escape the Backrooms ===== -->
+            <article class="cartes">
+                <div class="visuel">
+                    <!-- IMAGE : images/Escape-the-backrooms.jpg -->
+                    <img src="../images/Escape-the-backrooms.jpg" alt="Escape the Backrooms">
+                    <!-- VIDEO : videos/Escape-the-backrooms.mp4 -->
+                    <video src="../videos/Escape-the-backrooms.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Escape the Backrooms</h3>
+                    <span class="badge">7.1</span>
+                </div>
+                <p>Fuyez des niveaux étranges et angoissants, seul ou en coopération.</p>
+                <a href="escape-the-backrooms.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <!-- ===== ARK: Survival Evolved ===== -->
+            <article class="cartes">
+                <div class="visuel">
+                    <!-- IMAGE : images/Ark-survival-evolved.jpg -->
+                    <img src="../images/Ark-survival-evolved.jpg" alt="ARK: Survival Evolved">
+                    <!-- VIDEO : videos/Ark-survival-evolved.mp4 -->
+                    <video src="../videos/Ark-survival-evolved.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>ARK: Survival Evolved</h3>
+                    <span class="badge">70</span>
+                </div>
+                <p>Survivez sur une île de dinosaures : récoltez, construisez et apprivoisez.</p>
+                <a href="ark-survival-evolved.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <!-- ===== Pragmata ===== -->
+            <article class="cartes">
+                <div class="visuel">
+                    <!-- IMAGE : images/Pragmata.jpg -->
+                    <img src="../images/Pragmata.jpg" alt="Pragmata">
+                    <!-- VIDEO : videos/Pragmata.mp4 -->
+                    <video src="../videos/Pragmata.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Pragmata</h3>
+                    <span class="badge">85</span>
+                </div>
+                <p>Une aventure de science-fiction sur la Lune, avec Hugh et la jeune androïde Diana.</p>
+                <a href="pragmata.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <!-- ===== Subnautica ===== -->
+            <article class="cartes">
+                <div class="visuel">
+                    <!-- IMAGE : images/Subnautica.jpg -->
+                    <img src="../images/Subnautica.jpg" alt="Subnautica">
+                    <!-- VIDEO : videos/Subnautica.mp4 -->
+                    <video src="../videos/Subnautica.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Subnautica</h3>
+                    <span class="badge">87</span>
+                </div>
+                <p>Plongez dans un océan extraterrestre : explorez, fabriquez et survivez.</p>
+                <a href="subnautica.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <!-- ===== Pukey Goddess Shot Trick ===== -->
+            <article class="cartes">
+                <div class="visuel">
+                    <!-- IMAGE : images/Pukey-goddess-shot-trick.jpg -->
+                    <img src="../images/Pukey-goddess-shot-trick.jpg" alt="Pukey Goddess Shot Trick">
+                    <!-- VIDEO : videos/Pukey-goddess-shot-trick.mp4 -->
+                    <video src="../videos/Pukey-goddess-shot-trick.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Pukey Goddess Shot Trick</h3>
+                    <span class="badge">82</span>
+                </div>
+                <p>Affrontez un démon dans une roulette russe à boire, au fond d’un bar infernal.</p>
+                <a href="pukey-goddess-shot-trick.html" class="bouton-voir">Voir plus</a>
+            </article>
+            <!-- ===== Elden Ring Nightreign ===== -->
+            <article class="cartes">
+                <div class="visuel">
+                    <!-- IMAGE : images/Elden-ring-nightreign.jpg -->
+                    <img src="../images/Elden-ring-nightreign.jpg" alt="Elden Ring Nightreign">
+                    <!-- VIDEO : videos/Elden-ring-nightreign.mp4 -->
+                    <video src="../videos/Elden-ring-nightreign.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="infos">
+                    <h3>Elden Ring Nightreign</h3>
+                    <span class="badge">77</span>
+                </div>
+                <p>Affrontez la nuit à trois dans une aventure coopérative au cœur de l’univers d’Elden Ring.</p>
+                <a href="elden-ring-nightreign.html" class="bouton-voir">Voir plus</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NextPlay - Tous droits réservés.</p>
+    </footer>
 </body>
 </html>
